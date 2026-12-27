@@ -27,6 +27,7 @@ Every Agentica program is checked before it runs, and values never change in pla
 - [Research](#research)
 - [Websites](#websites)
 - [Contributing](#contributing)
+- [License](#license)
 
 ## Start here
 
@@ -166,3 +167,7 @@ The current tag of each package is in the [table of the repository](https://gith
 ## Contributing
 
 Did you make something with Agentica, or is something missing? Open an issue or a pull request with one line: the link, and what it does in plain words. The project must be public and must say how to run it.
+
+## License
+
+[CC0 1.0](LICENSE): this list is in the public domain. Each project keeps its own license.
